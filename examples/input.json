@@ -1,0 +1,201 @@
+{
+  "old": {
+    "state": 1,
+    "ledger": 1
+  },
+  "new": {
+    "state": 1,
+    "ledger": 3,
+    "note": 1
+  },
+  "rows": [
+    {
+      "task": "t0",
+      "identifier": "a0",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t0",
+      "identifier": "b0",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t1",
+      "identifier": "a1",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t1",
+      "identifier": "b1",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t2",
+      "identifier": "a2",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t2",
+      "identifier": "b2",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t3",
+      "identifier": "a3",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t3",
+      "identifier": "b3",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t4",
+      "identifier": "a4",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t4",
+      "identifier": "b4",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t5",
+      "identifier": "a5",
+      "position": 0,
+      "correct": 1,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 1,
+        "note": 0.5
+      }
+    },
+    {
+      "task": "t5",
+      "identifier": "b5",
+      "position": 1,
+      "correct": 0,
+      "visible": [
+        "state",
+        "ledger",
+        "note"
+      ],
+      "scores": {
+        "state": 1,
+        "ledger": 0,
+        "note": 0.5
+      }
+    }
+  ],
+  "seed": 71,
+  "draws": 999
+}

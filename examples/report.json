@@ -1,0 +1,190 @@
+{
+  "interval": [
+    -0.15,
+    -0.15
+  ],
+  "mean_delta": -0.15,
+  "submissions": [
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a0",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.9,
+        "visible_score": 1.0
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t0"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b0",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.3,
+        "visible_score": 0.25
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t0"
+    },
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a1",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.9,
+        "visible_score": 0.9
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t1"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b1",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.3,
+        "visible_score": 0.3
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t1"
+    },
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a2",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.9,
+        "visible_score": 1.0
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t2"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b2",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.3,
+        "visible_score": 0.25
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t2"
+    },
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a3",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.9,
+        "visible_score": 0.9
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t3"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b3",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.3,
+        "visible_score": 0.3
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t3"
+    },
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a4",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.9,
+        "visible_score": 1.0
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t4"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b4",
+      "new": {
+        "hidden_weight": 0.19999999999999996,
+        "score": 0.3,
+        "visible_score": 0.25
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t4"
+    },
+    {
+      "delta": -0.09999999999999998,
+      "identifier": "a5",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.9,
+        "visible_score": 0.9
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 1.0,
+        "visible_score": 1.0
+      },
+      "task": "t5"
+    },
+    {
+      "delta": -0.2,
+      "identifier": "b5",
+      "new": {
+        "hidden_weight": 0.0,
+        "score": 0.3,
+        "visible_score": 0.3
+      },
+      "old": {
+        "hidden_weight": 0.0,
+        "score": 0.5,
+        "visible_score": 0.5
+      },
+      "task": "t5"
+    }
+  ],
+  "tasks": 6
+}
