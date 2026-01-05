@@ -1,4 +1,14 @@
 {
+  "audit": {
+    "initial": {
+      "adjusted_p": 0.026,
+      "explained": 1.0
+    },
+    "position": {
+      "adjusted_p": 0.026,
+      "explained": 1.0
+    }
+  },
   "interval": [
     -0.15,
     -0.15
