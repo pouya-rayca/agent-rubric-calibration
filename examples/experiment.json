@@ -1,0 +1,29 @@
+[
+  {
+    "first_correct_probability": 0.5,
+    "rejections": {
+      "either": 0,
+      "initial": 0,
+      "position": 0
+    },
+    "trials": 30
+  },
+  {
+    "first_correct_probability": 0.75,
+    "rejections": {
+      "either": 9,
+      "initial": 1,
+      "position": 8
+    },
+    "trials": 30
+  },
+  {
+    "first_correct_probability": 1.0,
+    "rejections": {
+      "either": 30,
+      "initial": 0,
+      "position": 30
+    },
+    "trials": 30
+  }
+]
