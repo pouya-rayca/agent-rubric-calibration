@@ -38,6 +38,6 @@ def audit(data, result):
             perm[ix] = rng.permutation(y[ix])
         count += stats(perm).max() >= observed - 1e-12
     return {
-        name: dict(explained=float(s), adjusted_p=float(c / (n + 1)))
+        name: {"explained": float(s), "adjusted_p": float(c / (n + 1))}
         for name, s, c in zip(["initial", "position"], observed, count)
     }
