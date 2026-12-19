@@ -27,3 +27,9 @@ Rubrics map criterion names to positive weights. Supply scores in [0,1] for the 
 ## Scope
 
 The visible-only score is a diagnostic. Automatically dropping criteria could change the construct being measured. A small number of tasks makes bootstrap intervals unstable. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+## Validation study
+
+Probe identifier and position leakage with conditional permutation tests. Treat the first identifier character and exact position as categorical predictors. Center correctness within each task and measure how much residual variation each predictor explains. Permute labels within tasks and compare both statistics to the maximum null statistic in each draw. Small adjusted p-values warrant inspection for confounding or leaked labels.
+
+See the [analysis](rubriclab/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
