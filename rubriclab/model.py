@@ -10,11 +10,11 @@ def grade(rubric, scores, visible):
     accessible = sum(w for k, w in rubric.items() if k in visible)
     full = sum(w * scores[k] for k, w in rubric.items()) / total
     partial = sum(w * scores[k] for k, w in rubric.items() if k in visible)
-    return dict(
-        score=full,
-        visible_score=partial / accessible if accessible else None,
-        hidden_weight=1 - accessible / total,
-    )
+    return {
+        "score": full,
+        "visible_score": partial / accessible if accessible else None,
+        "hidden_weight": 1 - accessible / total,
+    }
 
 
 def validate(d):
@@ -59,7 +59,13 @@ def analyze(data):
         delta = b["score"] - a["score"]
         grouped[r["task"]].append(delta)
         records.append(
-            dict(task=r["task"], identifier=r["identifier"], old=a, new=b, delta=delta)
+            {
+                "task": r["task"],
+                "identifier": r["identifier"],
+                "old": a,
+                "new": b,
+                "delta": delta,
+            }
         )
     means = np.array([np.mean(v) for v in grouped.values()])
     rng = np.random.default_rng(data.get("seed", 0))
@@ -67,9 +73,9 @@ def analyze(data):
         rng.choice(means, size=len(means)).mean()
         for _ in range(data.get("draws", 1000))
     ]
-    return dict(
-        submissions=records,
-        tasks=len(means),
-        mean_delta=float(means.mean()),
-        interval=np.quantile(samples, [0.025, 0.975]).tolist(),
-    )
+    return {
+        "submissions": records,
+        "tasks": len(means),
+        "mean_delta": float(means.mean()),
+        "interval": np.quantile(samples, [0.025, 0.975]).tolist(),
+    }
