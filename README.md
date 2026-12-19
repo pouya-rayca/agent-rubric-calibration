@@ -1,5 +1,7 @@
 # Auditing rubric revisions and shortcuts in agent evaluation
 
+[![Tracked source bytes by language, including tests](docs/source-bytes.svg)](#implementation-map)
+
 An evaluation may appear to improve because one task received more attempts or because answer order revealed the label. This project separates paired changes in score from signals that may be visible before solving the task.
 
 Audit changes in agent scores with evidence-aware criteria and paired task resampling. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
@@ -18,7 +20,7 @@ flowchart LR
 
 **[Partial identification of a rubric revision](docs/advanced-engine.md)**
 
-A reported score can depend on a criterion whose supporting evidence was invisible. The [Go audit](../engines/main.go) asks whether the direction of a score change survives every possible reassessment of the hidden evidence.
+A reported score can depend on a criterion whose supporting evidence was invisible. The [Go audit](engines/main.go) asks whether the direction of a score change survives every possible reassessment of the hidden evidence.
 
 ```sh
 go run ./engines < examples/input.json
@@ -27,6 +29,8 @@ go run ./engines < examples/input.json
 [Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Implementation map
+
+The chart counts bytes in tracked source and test files by extension. It excludes data, documentation, lockfiles and workflow configuration. Rebuild it from the repository root with `python scripts/source_bytes.py` after staging new files. GitHub Linguist uses its own classification rules.
 
 | Language | Module | Responsibility |
 | --- | --- | --- |
