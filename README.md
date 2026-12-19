@@ -14,6 +14,18 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Additional analysis
+
+**[Partial identification of a rubric revision](docs/advanced-engine.md)**
+
+A reported score can depend on a criterion whose supporting evidence was invisible. The [Go audit](../engines/main.go) asks whether the direction of a score change survives every possible reassessment of the hidden evidence.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
+
 ## Implementation map
 
 | Language | Module | Responsibility |

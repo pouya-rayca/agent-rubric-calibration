@@ -1,0 +1,340 @@
+{
+  "task_count": 6,
+  "task_average": {
+    "recorded_change": -0.14999999999999997,
+    "feasible_change": {
+      "lower": -0.19999999999999996,
+      "upper": -0.09999999999999998
+    }
+  },
+  "task_effects": {
+    "t0": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.25,
+        "upper": -0.04999999999999999
+      }
+    },
+    "t1": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.15,
+        "upper": -0.15
+      }
+    },
+    "t2": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.25,
+        "upper": -0.04999999999999999
+      }
+    },
+    "t3": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.15,
+        "upper": -0.15
+      }
+    },
+    "t4": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.25,
+        "upper": -0.04999999999999999
+      }
+    },
+    "t5": {
+      "recorded_change": -0.15,
+      "feasible_change": {
+        "lower": -0.15,
+        "upper": -0.15
+      }
+    }
+  },
+  "attribution": [
+    {
+      "name": "ledger",
+      "old_share": 0.5,
+      "new_share": 0.6,
+      "contribution": {
+        "recorded_change": 0.04999999999999999,
+        "feasible_change": {
+          "lower": 0.04999999999999999,
+          "upper": 0.04999999999999999
+        }
+      },
+      "hidden_fraction": 0
+    },
+    {
+      "name": "note",
+      "old_share": 0,
+      "new_share": 0.2,
+      "contribution": {
+        "recorded_change": 0.09999999999999999,
+        "feasible_change": {
+          "lower": 0.049999999999999996,
+          "upper": 0.15
+        }
+      },
+      "hidden_fraction": 0.49999999999999994
+    },
+    {
+      "name": "state",
+      "old_share": 0.5,
+      "new_share": 0.2,
+      "contribution": {
+        "recorded_change": -0.3,
+        "feasible_change": {
+          "lower": -0.3,
+          "upper": -0.3
+        }
+      },
+      "hidden_fraction": 0
+    }
+  ],
+  "rows": [
+    {
+      "task": "t0",
+      "identifier": "a0",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8,
+        "upper": 1
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.2,
+          "upper": 0
+        }
+      },
+      "direction": "unresolved"
+    },
+    {
+      "task": "t0",
+      "identifier": "b0",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.2,
+        "upper": 0.4
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.3,
+          "upper": -0.09999999999999998
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t1",
+      "identifier": "a1",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8999999999999999,
+        "upper": 0.8999999999999999
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.1,
+          "upper": -0.1
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t1",
+      "identifier": "b1",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.30000000000000004,
+        "upper": 0.30000000000000004
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.19999999999999998,
+          "upper": -0.19999999999999998
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t2",
+      "identifier": "a2",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8,
+        "upper": 1
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.2,
+          "upper": 0
+        }
+      },
+      "direction": "unresolved"
+    },
+    {
+      "task": "t2",
+      "identifier": "b2",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.2,
+        "upper": 0.4
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.3,
+          "upper": -0.09999999999999998
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t3",
+      "identifier": "a3",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8999999999999999,
+        "upper": 0.8999999999999999
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.1,
+          "upper": -0.1
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t3",
+      "identifier": "b3",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.30000000000000004,
+        "upper": 0.30000000000000004
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.19999999999999998,
+          "upper": -0.19999999999999998
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t4",
+      "identifier": "a4",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8,
+        "upper": 1
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.2,
+          "upper": 0
+        }
+      },
+      "direction": "unresolved"
+    },
+    {
+      "task": "t4",
+      "identifier": "b4",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.2,
+        "upper": 0.4
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.3,
+          "upper": -0.09999999999999998
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t5",
+      "identifier": "a5",
+      "old_score": {
+        "lower": 1,
+        "upper": 1
+      },
+      "new_score": {
+        "lower": 0.8999999999999999,
+        "upper": 0.8999999999999999
+      },
+      "change": {
+        "recorded_change": -0.1,
+        "feasible_change": {
+          "lower": -0.1,
+          "upper": -0.1
+        }
+      },
+      "direction": "decrease"
+    },
+    {
+      "task": "t5",
+      "identifier": "b5",
+      "old_score": {
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "new_score": {
+        "lower": 0.30000000000000004,
+        "upper": 0.30000000000000004
+      },
+      "change": {
+        "recorded_change": -0.19999999999999998,
+        "feasible_change": {
+          "lower": -0.19999999999999998,
+          "upper": -0.19999999999999998
+        }
+      },
+      "direction": "decrease"
+    }
+  ],
+  "evidence_priority": [
+    "note"
+  ]
+}
