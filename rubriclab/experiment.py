@@ -14,12 +14,12 @@ def trial(rng, p, tasks):
         flip = int(rng.integers(2))
         for j in range(2):
             rows.append(
-                dict(
-                    task=t,
-                    identifier=str(j ^ flip),
-                    position=j,
-                    correct=int(j == winner),
-                )
+                {
+                    "task": t,
+                    "identifier": str(j ^ flip),
+                    "position": j,
+                    "correct": int(j == winner),
+                }
             )
     return rows
 
@@ -28,17 +28,19 @@ def experiment():
     rng = np.random.default_rng(42)
     out = []
     for p in [0.5, 0.75, 1.0]:
-        counts = dict(initial=0, position=0, either=0)
+        counts = {"initial": 0, "position": 0, "either": 0}
         for _ in range(30):
-            data = dict(
-                rows=trial(rng, p, 16), seed=int(rng.integers(100000)), draws=199
-            )
+            data = {
+                "rows": trial(rng, p, 16),
+                "seed": int(rng.integers(100000)),
+                "draws": 199,
+            }
             results = audit(data, {})
             flagged = [k for k, r in results.items() if r["adjusted_p"] <= 0.05]
             for key in flagged:
                 counts[key] += 1
             counts["either"] += int(bool(flagged))
-        out.append(dict(first_correct_probability=p, trials=30, rejections=counts))
+        out.append({"first_correct_probability": p, "trials": 30, "rejections": counts})
     return out
 
 
