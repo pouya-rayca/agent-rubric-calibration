@@ -2,7 +2,17 @@
 
 An evaluation may appear to improve because one task received more attempts or because answer order revealed the label. This project separates paired changes in score from signals that may be visible before solving the task.
 
-Audit changes in agent scores with evidence-aware criteria and paired task resampling. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
+[Replicate the comparison](RESEARCH.md) · [Run locally](#run-the-study) · [Methods](docs/methods.md) · [Verification](docs/verification.md) · [Service guide](docs/operations.md)
+
+## Why does a zero-width bootstrap interval leave room for disagreement?
+
+At the recorded hidden scores, every task has the same mean change. Changing just six unavailable notes moves the overall revision effect from **−0.20 to −0.10** across the two extreme scenarios. [See the sensitivity analysis →](RESEARCH.md)
+
+## What can an abstention tell us about the label?
+
+In the [simulation](judges/results.json), modeling abstentions that depended on the underlying label reduced classification error from 13.85% to 7.05% compared with ignoring those abstentions. Correlated errors among judges still damaged calibration.
+
+[Latent labels, judge reliability and selective adjudication](judges/README.md) · [Study implementation](judges/)
 
 ```mermaid
 flowchart LR
@@ -13,18 +23,6 @@ flowchart LR
     E["Conditional leakage probes"]
     A --> B --> C --> D --> E
 ```
-
-## Additional analysis
-
-**[Partial identification of a rubric revision](docs/advanced-engine.md)**
-
-A reported score can depend on a criterion whose supporting evidence was invisible. The [Go audit](engines/main.go) asks whether the direction of a score change survives every possible reassessment of the hidden evidence.
-
-```sh
-go run ./engines < examples/input.json
-```
-
-[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Run the study
 
@@ -46,6 +44,16 @@ The first command after installation reads [this input](examples/input.json) and
 With the first position always correct, the permutation audit flagged position in 30 of 30 runs. With a first-position success probability of 0.75, it flagged position in 8 of 30 runs.
 
 Inspect each criterion’s evidence access before changing weights. The permutation audit centers labels by task and reassigns them only among that task’s attempts. A positive result can arise from ordering by difficulty or reviewer processes. Investigate the source before labeling it leakage.
+
+## [Partial identification of a rubric revision](docs/advanced-engine.md)
+
+A reported score can depend on a criterion whose supporting evidence was invisible. The [Go audit](engines/main.go) asks whether the direction of a score change survives every possible reassessment of the hidden evidence.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Read the implementation
 
