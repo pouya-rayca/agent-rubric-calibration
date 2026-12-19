@@ -33,3 +33,15 @@ The visible-only score is a diagnostic. Automatically dropping criteria could ch
 Probe identifier and position leakage with conditional permutation tests. Treat the first identifier character and exact position as categorical predictors. Center correctness within each task and measure how much residual variation each predictor explains. Permute labels within tasks and compare both statistics to the maximum null statistic in each draw. Small adjusted p-values warrant inspection for confounding or leaked labels.
 
 See the [analysis](rubriclab/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
+
+## Reproduce the experiment
+
+**Estimate false alarms and sensitivity under planted position bias**
+
+Generate independent tasks containing two attempts with exactly one correct answer. Randomize identifier initials independently of correctness. Vary the chance that the first attempt is correct. Count how often the maximum-statistic permutation test flags either feature at the 5% level. This small simulation is a smoke test with substantial sampling error.
+
+```sh
+python -m rubriclab.experiment
+```
+
+[Experiment code](rubriclab/experiment.py) · [Recorded results](examples/experiment.json) · [Checks](tests/test_experiment.py)
